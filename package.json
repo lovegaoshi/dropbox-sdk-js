@@ -25,6 +25,7 @@
         "report": "nyc report --reporter=lcov --reporter=text",
         "clean": "rm -rf dist es cjs",
         "generate-docs": "jsdoc -c ./.jsdoc.json",
+        "prepare": "npm run build",
         "coverage:unit": "cross-env BABEL_ENV=coverage nyc --reporter=lcov npm run test:unit",
         "coverage:integration": "cross-env BABEL_ENV=coverage nyc --reporter=lcov npm run test:integration"
     },
